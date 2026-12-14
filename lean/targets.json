@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-140257-BD2B-ThreeColorabilityOfGreatCircleArrangements",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c8f01964884512a4a94a821f2d2a23933c5a1624ecfa6e89ad34a7d2a666f3d7",
+      "source": {
+        "revision": "3e181e245a7d4e72116ee19b7cb03e7ea791c752",
+        "path": "README.md",
+        "sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720",
+        "authors": [
+          "Stefan Felsner",
+          "Ferrán Hurtado",
+          "Marc Noy",
+          "Ileana Streinu"
+        ],
+        "locator": "Problem 44, Statement, arrangement graph formulation",
+        "prior_credit": "Felsner, Hurtado, Noy and Streinu posed the arrangement graph question. Stan Wagon posed the equivalent face coloring question for zonohedra. The Open Problems Project records both as Problem 44."
+      },
+      "reading": {
+        "en": {
+          "statement": "In every finite family of distinct great circles on the unit sphere with no three concurrent, can one assign three colors to the intersection points so that consecutive crossings along each circle receive different colors?",
+          "title": "Three-coloring the crossing points of great circles",
+          "value": "The target treats every finite size and retains the two crossing points of each circle pair as separate vertices. It leaves their color relationship to the adjacency constraints."
+        },
+        "zh": {
+          "statement": "在单位球面上任取有限个互异的大圆，且没有三个大圆通过同一点。能否用三种颜色给所有交点染色，使沿每个大圆相邻的交点异色？",
+          "title": "大圆排列交点的三染色问题",
+          "value": "命题覆盖任意有限规模，保留每对大圆产生的两个不同交点。两个点的颜色关系只受相邻约束限制。"
+        }
+      }
+    }
+  }
 }
