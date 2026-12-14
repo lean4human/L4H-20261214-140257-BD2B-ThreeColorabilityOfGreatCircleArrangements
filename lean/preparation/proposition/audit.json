@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "When the family contains fewer than two circles the crossing predicate has no witnesses.",
+      "clause": "family",
+      "conclusion": "The simple family hypothesis represents distinct great circles with no common point of three circles.",
+      "definitions": "Each real unit normal cuts a great circle in the unit sphere by a homogeneous dot product equation.",
+      "dependencies": "The encoding uses finite indices and real dot products and does not assume a coloring theorem.",
+      "hypotheses": "A point on one plane outside the other excludes duplicate circles, including opposite normals.",
+      "nonvacuity": "The three coordinate normals form a simple family whose crossings are the six axis points.",
+      "quantifiers": "The finite family has arbitrary size n and the pair and triple tests range over all distinct indices.",
+      "scope_and_credit": "Problem 44 credits Felsner, Hurtado, Noy and Streinu for this formulation and Wagon for its dual.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For coordinate normals e1 and e2 the two crossing triples are e3 and the point opposite e3.",
+      "clause": "crossings",
+      "conclusion": "The two unit points belonging to the intersection of two planes are separate triples.",
+      "definitions": "Orthogonality to the two distinct normals puts each point on the intersection of their circles.",
+      "dependencies": "The incidence condition depends only on the normals, so orientation or cyclic-order choices are unnecessary.",
+      "hypotheses": "The no-triple condition ensures that a crossing belongs to exactly two members of the family.",
+      "nonvacuity": "The two points are distinct by their third coordinates and both satisfy the incidence equations.",
+      "quantifiers": "Both endpoints range over real triples and must each lie on the sphere and two distinct circles.",
+      "scope_and_credit": "The predicate implements the vertex description in Problem 44 for the original sphere.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The longer arc contains an endpoint antipode. For antipodal endpoints, a third circle cuts both open semicircles.",
+      "clause": "arcs",
+      "conclusion": "A strict sign change cuts the interior of the shorter arc. Nonnegative products exclude all such cuts.",
+      "definitions": "Nonantipodal endpoints determine a shorter arc traced by normalized positive combinations.",
+      "dependencies": "Linearity of the real dot product proves the cut test, and normalization preserves its sign.",
+      "hypotheses": "A distinct plane cannot contain both nonantipodal endpoints because those vectors span the common plane.",
+      "nonvacuity": "For two circles both semicircles between the antipodal crossings have empty interiors and impose the same inequality.",
+      "quantifiers": "The condition ranges over every pair of distinct crossings lying on a common great circle.",
+      "scope_and_credit": "Parallel arcs produce a repeated inequality, which is sufficient for the source vertex-coloring question.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The empty crossing set is vacuous. Noncrossing triples can be assigned any one of the three colors.",
+      "clause": "palette",
+      "conclusion": "Different colors at adjacent points are precisely the required proper vertex coloring using at most three colors.",
+      "definitions": "Restricting the function on real triples to crossings gives a coloring of the arrangement vertices.",
+      "dependencies": "The palette is the three-element finite type and there is no imposed identification of antipodal points.",
+      "hypotheses": "A pair is constrained when both triples are crossings and the common-circle arc test succeeds.",
+      "nonvacuity": "The two distinct crossings of two circles satisfy the adjacency test and must receive different colors.",
+      "quantifiers": "One coloring into Fin 3 is chosen for the entire family before quantifying the adjacent pairs.",
+      "scope_and_credit": "The ordinary coloring problem is distinct from an antipodal coloring and from the twelve-circle case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "2b21fece4cba18c027c855810c471728d857be151e39b75c8c0e2f1a64809f25",
+  "repository": "lean4human/L4H-20261214-140257-BD2B-ThreeColorabilityOfGreatCircleArrangements",
+  "reviewer_operation": "site-review-M9TyytQABKRpf4QBLT_i7S-Dqm1yimTNp31WdR49KuA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Unit normals describe the great circles and the pair and triple clauses enforce a simple family. The crossing test includes the two intersections of each pair. The sign products and the antipodal boundary cases recover the empty-arc edges. A proper coloring of these vertices is equivalent to the displayed coloring over all triples.",
+  "source_digest": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720",
+  "target_id": "proposition"
+}
