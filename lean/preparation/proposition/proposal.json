@@ -1,0 +1,96 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Assume that no three circles meet at a point",
+      "id": "family",
+      "lean_fragment": "∀ (n : ℕ) (a : Fin n → SphereCoordinates), simpleGreatCircles a →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "has a vertex for each intersection point",
+      "id": "crossings",
+      "lean_fragment": "∀ x y, crossingPoint a x → crossingPoint a y →",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "an edge for each arc directly connecting two intersection points",
+      "id": "arcs",
+      "lean_fragment": "consecutiveOnCircle a x y → color x ≠ color y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "vertex $3$-colorable?",
+      "id": "palette",
+      "lean_fragment": "∃ color : SphereCoordinates → Fin 3,",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-3e181e245a7d4e72116ee19b7cb03e7ea791c752",
+  "reading": {
+    "en": {
+      "contribution": "The target treats every finite size and retains the two crossing points of each circle pair as separate vertices. It leaves their color relationship to the adjacency constraints.",
+      "credit": "Felsner, Hurtado, Noy and Streinu posed the arrangement graph question. Stan Wagon posed the equivalent face coloring question for zonohedra. The Open Problems Project records both as Problem 44.",
+      "motivation": "Each circle orders its crossings cyclically. A single coloring must respect all of those cyclic orders at once.",
+      "statement": "In every finite family of distinct great circles on the unit sphere with no three concurrent, can one assign three colors to the intersection points so that consecutive crossings along each circle receive different colors?",
+      "title": "Three-coloring the crossing points of great circles"
+    },
+    "zh": {
+      "contribution": "命题覆盖任意有限规模，保留每对大圆产生的两个不同交点。两个点的颜色关系只受相邻约束限制。",
+      "credit": "Felsner、Hurtado、Noy 和 Streinu 提出大圆排列图问题。Stan Wagon 提出了等价的带状多面体面着色问题。The Open Problems Project 将两种表述收录为第 44 题。",
+      "motivation": "每个大圆都给交点规定了一个循环顺序。同一套染色必须同时满足所有大圆的相邻约束。",
+      "statement": "在单位球面上任取有限个互异的大圆，且没有三个大圆通过同一点。能否用三种颜色给所有交点染色，使沿每个大圆相邻的交点异色？",
+      "title": "大圆排列交点的三染色问题"
+    }
+  },
+  "repository": "lean4human/L4H-20261214-140257-BD2B-ThreeColorabilityOfGreatCircleArrangements",
+  "review_scope": {
+    "boundary_cases": "For zero or one circle there are no crossings. With two circles the two antipodal crossings are consecutive and all arcs give the same inequality. With three or more circles any antipodal pair is strictly separated by a third plane, and both semicircles have intermediate crossings. A nonantipodal pair has a longer arc containing the antipode of one endpoint in its interior.",
+    "correspondence": {
+      "conclusion": "A coloring on all real triples restricts to the crossings. Conversely a coloring of the crossings extends by assigning any color elsewhere. Opposite unit vectors are distinct inputs.",
+      "correspondence": "For nonantipodal crossings on one circle, a different plane cuts the open shorter arc exactly when its two endpoint dot products have opposite signs. Indeed their positive linear combination can vanish precisely in that case, since vanishing at both endpoints would force the planes to agree. Thus all products being nonnegative means the shorter arc is empty. The boundary cases cover antipodes and longer arcs.",
+      "definitions": "A crossing is a unit vector orthogonal to two distinct normals. On a circle their cyclic order makes adjacent crossings the endpoints of empty arcs.",
+      "hypotheses": "For each pair the witness on one circle outside the other excludes equal circles, including opposite choices of the same normal. The last clause excludes any triple crossing.",
+      "reviewer": "site-review-M9TyytQABKRpf4QBLT_i7S-Dqm1yimTNp31WdR49KuA",
+      "scope": "The two questions in the Statement describe the same target. The Partial and Related Results section cites other literature for context, including fractional bounds, special arrangements and a stronger antipodal constraint. These references are not new claims proved in the entry.",
+      "source_statement": "Problem 44 explicitly asks the arrangement-graph question as an equivalent formulation of zonohedron face coloring."
+    },
+    "dependencies": "The real dot product determines the through-origin planes. The normalized positive linear combinations of two nonantipodal unit vectors trace the shorter arc in their plane.",
+    "domains": "The sphere consists of real triples of unit length. Finite families are indexed by Fin n. Every great circle is the section perpendicular to some unit normal.",
+    "nonvacuity": "The three coordinate planes yield a simple family. Two distinct coordinate planes already give two crossings requiring different colors.",
+    "preparer": "site-publication-3e181e245a7d4e72116ee19b7cb03e7ea791c752",
+    "reviewer": "site-review-M9TyytQABKRpf4QBLT_i7S-Dqm1yimTNp31WdR49KuA",
+    "source_sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720",
+    "target_digest": "c8f01964884512a4a94a821f2d2a23933c5a1624ecfa6e89ad34a7d2a666f3d7"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Stefan Felsner",
+      "Ferrán Hurtado",
+      "Marc Noy",
+      "Ileana Streinu"
+    ],
+    "locator": "Problem 44, Statement, arrangement graph formulation",
+    "path": "README.md",
+    "prior_credit": "Felsner, Hurtado, Noy and Streinu posed the arrangement graph question. Stan Wagon posed the equivalent face coloring question for zonohedra. The Open Problems Project records both as Problem 44.",
+    "revision": "3e181e245a7d4e72116ee19b7cb03e7ea791c752",
+    "sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720"
+  },
+  "source_digest": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720",
+  "sources": {
+    "README.md": {
+      "sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Basic.Real.Basic\n\nabbrev SphereCoordinates := ℝ × ℝ × ℝ\n\ndef circlePairing (u v : SphereCoordinates) : ℝ :=\n  u.1 * v.1 + u.2.1 * v.2.1 + u.2.2 * v.2.2\n\ndef onUnitSphere (x : SphereCoordinates) : Prop :=\n  circlePairing x x = 1\n\ndef simpleGreatCircles {n : ℕ} (a : Fin n → SphereCoordinates) : Prop :=\n  (∀ i, onUnitSphere (a i)) ∧\n  (∀ i j, i ≠ j → ∃ x, onUnitSphere x ∧\n    circlePairing (a i) x = 0 ∧ circlePairing (a j) x ≠ 0) ∧\n  (∀ i j k, i ≠ j → i ≠ k → j ≠ k → ∀ x, onUnitSphere x →\n    circlePairing (a i) x = 0 → circlePairing (a j) x = 0 →\n    circlePairing (a k) x ≠ 0)\n\ndef crossingPoint {n : ℕ} (a : Fin n → SphereCoordinates)\n    (x : SphereCoordinates) : Prop :=\n  onUnitSphere x ∧ ∃ i j, i ≠ j ∧\n    circlePairing (a i) x = 0 ∧ circlePairing (a j) x = 0\n\ndef consecutiveOnCircle {n : ℕ} (a : Fin n → SphereCoordinates)\n    (x y : SphereCoordinates) : Prop :=\n  x ≠ y ∧\n  (∃ i, circlePairing (a i) x = 0 ∧ circlePairing (a i) y = 0) ∧\n  (∀ k, 0 ≤ circlePairing (a k) x * circlePairing (a k) y)\n\ndef wishpool_target_prop : Prop :=\n  ∀ (n : ℕ) (a : Fin n → SphereCoordinates), simpleGreatCircles a →\n    ∃ color : SphereCoordinates → Fin 3,\n      ∀ x y, crossingPoint a x → crossingPoint a y →\n        consecutiveOnCircle a x y → color x ≠ color y\n",
+    "state": "preparing",
+    "target_digest": "c8f01964884512a4a94a821f2d2a23933c5a1624ecfa6e89ad34a7d2a666f3d7"
+  },
+  "target_id": "proposition"
+}

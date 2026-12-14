@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "c8f01964884512a4a94a821f2d2a23933c5a1624ecfa6e89ad34a7d2a666f3d7",
-      "source": {
-        "revision": "3e181e245a7d4e72116ee19b7cb03e7ea791c752",
-        "path": "README.md",
-        "sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720",
-        "authors": [
-          "Stefan Felsner",
-          "Ferrán Hurtado",
-          "Marc Noy",
-          "Ileana Streinu"
-        ],
-        "locator": "Problem 44, Statement, arrangement graph formulation",
-        "prior_credit": "Felsner, Hurtado, Noy and Streinu posed the arrangement graph question. Stan Wagon posed the equivalent face coloring question for zonohedra. The Open Problems Project records both as Problem 44."
-      },
       "reading": {
         "en": {
           "statement": "In every finite family of distinct great circles on the unit sphere with no three concurrent, can one assign three colors to the intersection points so that consecutive crossings along each circle receive different colors?",
@@ -38,7 +23,46 @@
           "title": "大圆排列交点的三染色问题",
           "value": "命题覆盖任意有限规模，保留每对大圆产生的两个不同交点。两个点的颜色关系只受相邻约束限制。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "For zero or one circle there are no crossings. With two circles the two antipodal crossings are consecutive and all arcs give the same inequality. With three or more circles any antipodal pair is strictly separated by a third plane, and both semicircles have intermediate crossings. A nonantipodal pair has a longer arc containing the antipode of one endpoint in its interior.",
+        "correspondence": {
+          "conclusion": "A coloring on all real triples restricts to the crossings. Conversely a coloring of the crossings extends by assigning any color elsewhere. Opposite unit vectors are distinct inputs.",
+          "correspondence": "For nonantipodal crossings on one circle, a different plane cuts the open shorter arc exactly when its two endpoint dot products have opposite signs. Indeed their positive linear combination can vanish precisely in that case, since vanishing at both endpoints would force the planes to agree. Thus all products being nonnegative means the shorter arc is empty. The boundary cases cover antipodes and longer arcs.",
+          "definitions": "A crossing is a unit vector orthogonal to two distinct normals. On a circle their cyclic order makes adjacent crossings the endpoints of empty arcs.",
+          "hypotheses": "For each pair the witness on one circle outside the other excludes equal circles, including opposite choices of the same normal. The last clause excludes any triple crossing.",
+          "reviewer": "site-review-M9TyytQABKRpf4QBLT_i7S-Dqm1yimTNp31WdR49KuA",
+          "scope": "The two questions in the Statement describe the same target. The Partial and Related Results section cites other literature for context, including fractional bounds, special arrangements and a stronger antipodal constraint. These references are not new claims proved in the entry.",
+          "source_statement": "Problem 44 explicitly asks the arrangement-graph question as an equivalent formulation of zonohedron face coloring."
+        },
+        "dependencies": "The real dot product determines the through-origin planes. The normalized positive linear combinations of two nonantipodal unit vectors trace the shorter arc in their plane.",
+        "domains": "The sphere consists of real triples of unit length. Finite families are indexed by Fin n. Every great circle is the section perpendicular to some unit normal.",
+        "evidence": {
+          "audit_sha256": "d1e3b5a27b34593c91168920a567dcc168899d4b42b87d82e975633752cee8c5",
+          "owner_pull_request": 1,
+          "proposal_sha256": "2b21fece4cba18c027c855810c471728d857be151e39b75c8c0e2f1a64809f25"
+        },
+        "nonvacuity": "The three coordinate planes yield a simple family. Two distinct coordinate planes already give two crossings requiring different colors.",
+        "preparer": "site-publication-3e181e245a7d4e72116ee19b7cb03e7ea791c752",
+        "reviewer": "site-review-M9TyytQABKRpf4QBLT_i7S-Dqm1yimTNp31WdR49KuA",
+        "source_sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720",
+        "target_digest": "c8f01964884512a4a94a821f2d2a23933c5a1624ecfa6e89ad34a7d2a666f3d7"
+      },
+      "source": {
+        "authors": [
+          "Stefan Felsner",
+          "Ferrán Hurtado",
+          "Marc Noy",
+          "Ileana Streinu"
+        ],
+        "locator": "Problem 44, Statement, arrangement graph formulation",
+        "path": "README.md",
+        "prior_credit": "Felsner, Hurtado, Noy and Streinu posed the arrangement graph question. Stan Wagon posed the equivalent face coloring question for zonohedra. The Open Problems Project records both as Problem 44.",
+        "revision": "3e181e245a7d4e72116ee19b7cb03e7ea791c752",
+        "sha256": "e07e366bf061a717d9c9daa503e10ff6f4ad7f30ba79ccad0fb24767be166720"
+      },
+      "state": "ready",
+      "target_digest": "c8f01964884512a4a94a821f2d2a23933c5a1624ecfa6e89ad34a7d2a666f3d7"
     }
   }
 }
